@@ -8,7 +8,7 @@ dumpobj -- dump an OMF file.
 
 ## OPTIONS ##
 
-| Flag | Meaning |
+| Option       | Effect |
 |:-----|:-------------------|
 | `-H` | Dump headers only. |
 | `-D` | Suppress hex dump. |
